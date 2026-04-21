@@ -1,0 +1,30 @@
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.csproj.AssemblyReference.cache
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.AssemblyInfoInputs.cache
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.AssemblyInfo.cs
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.csproj.CoreCompileInputs.cache
+E:\Project-net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.deps.json
+E:\Project-net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.dll
+E:\Project-net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project-net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project-net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentM.589D761C.Up2Date
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.dll
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\refint\StudentManagement.Application.dll
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project-net\backend\StudentManagement.Application\obj\Debug\net10.0\ref\StudentManagement.Application.dll
+E:\Project- Dot Net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.deps.json
+E:\Project- Dot Net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.dll
+E:\Project- Dot Net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project- Dot Net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Application\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.csproj.AssemblyReference.cache
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.AssemblyInfoInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.AssemblyInfo.cs
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.csproj.CoreCompileInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentM.589D761C.Up2Date
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.dll
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\refint\StudentManagement.Application.dll
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project- Dot Net\backend\StudentManagement.Application\obj\Debug\net10.0\ref\StudentManagement.Application.dll

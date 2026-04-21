@@ -1,0 +1,38 @@
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.deps.json
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.runtimeconfig.json
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.dll
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.pdb
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Application.dll
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project-net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.csproj.AssemblyReference.cache
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.AssemblyInfoInputs.cache
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.AssemblyInfo.cs
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentM.54534901.Up2Date
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.dll
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\refint\StudentManagement.Infrastructure.dll
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.pdb
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.genruntimeconfig.cache
+E:\Project-net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\ref\StudentManagement.Infrastructure.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.deps.json
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.runtimeconfig.json
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Infrastructure.pdb
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Application.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Application.pdb
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.csproj.AssemblyReference.cache
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.AssemblyInfoInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.AssemblyInfo.cs
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.csproj.CoreCompileInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentM.54534901.Up2Date
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\refint\StudentManagement.Infrastructure.dll
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.pdb
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\StudentManagement.Infrastructure.genruntimeconfig.cache
+E:\Project- Dot Net\backend\StudentManagement.Infrastructure\obj\Debug\net10.0\ref\StudentManagement.Infrastructure.dll

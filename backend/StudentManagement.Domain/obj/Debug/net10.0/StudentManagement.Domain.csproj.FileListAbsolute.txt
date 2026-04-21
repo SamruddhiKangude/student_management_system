@@ -1,0 +1,22 @@
+E:\Project-net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.deps.json
+E:\Project-net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project-net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.AssemblyInfoInputs.cache
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.AssemblyInfo.cs
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.csproj.CoreCompileInputs.cache
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\refint\StudentManagement.Domain.dll
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project-net\backend\StudentManagement.Domain\obj\Debug\net10.0\ref\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.deps.json
+E:\Project- Dot Net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Domain\bin\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.AssemblyInfoInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.AssemblyInfo.cs
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.csproj.CoreCompileInputs.cache
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\refint\StudentManagement.Domain.dll
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\StudentManagement.Domain.pdb
+E:\Project- Dot Net\backend\StudentManagement.Domain\obj\Debug\net10.0\ref\StudentManagement.Domain.dll
